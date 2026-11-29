@@ -293,6 +293,18 @@ a {
   margin: 0;
 }
 
+.recipe-plant-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 21px 0 0;
+  font-size: 0.95rem;
+}
+
+.recipe-plant-count span {
+  transform: translateY(5px);
+}
+
 .recipe-tips {
   margin-top: 28px;
   color: var(--muted);
