@@ -46,7 +46,7 @@ a {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  width: min(100% - 96px, 1760px);
+  width: calc(100% - var(--recipe-column-space) - var(--recipe-column-space));
   height: 100%;
   margin: 0 auto;
 }
@@ -421,7 +421,7 @@ a {
 .site-footer {
   display: grid;
   grid-template-columns: 1fr 280px;
-  width: min(100% - 96px, 1760px);
+  width: calc(100% - var(--recipe-column-space) - var(--recipe-column-space));
   margin: 0 auto;
   padding-bottom: 54px;
   color: #fff;
@@ -461,11 +461,6 @@ a {
   :root {
     --header-height: 88px;
     --recipe-column-space: 50px;
-  }
-
-  .site-nav,
-  .site-footer {
-    width: min(100% - 48px, 1760px);
   }
 
   .nav-group {
@@ -518,7 +513,7 @@ a {
   .site-nav {
     grid-template-columns: 1fr auto;
     gap: 16px;
-    width: calc(100% - 36px);
+    width: calc(100% - var(--recipe-column-space) - var(--recipe-column-space));
     padding: 18px 0;
   }
 
@@ -593,7 +588,7 @@ a {
 
   .site-footer {
     grid-template-columns: 1fr;
-    width: calc(100% - 36px);
+    width: calc(100% - var(--recipe-column-space) - var(--recipe-column-space));
   }
 
   .site-footer p {
@@ -787,6 +782,7 @@ a {
   }
 
   .site-footer {
+    width: calc(100% - 36px);
     padding-bottom: 22px;
   }
 
